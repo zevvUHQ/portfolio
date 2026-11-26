@@ -211,10 +211,10 @@ img.thumb { display: block; padding: 0; background: #e4e0d6; }
 .tools li { font-size: 14px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; }
 
 /* ---------- Hors écran ---------- */
-.perso { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
-.perso-text { order: -1; }
+.perso { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: center; }
+.perso-text { order: -1; grid-column: 3 / span 5; }
 .perso-big {
-  font-size: var(--t-name); font-weight: 500; letter-spacing: -.05em; line-height: .95; justify-self: center;
+  font-size: var(--t-name); font-weight: 500; letter-spacing: -.05em; line-height: .95; justify-self: center; grid-column: 9 / -1;
   color: var(--accent); white-space: nowrap;
 }
 .perso-text h2 { margin-bottom: 18px; }
@@ -277,6 +277,7 @@ img.thumb { display: block; padding: 0; background: #e4e0d6; }
   .hero-intro { flex-direction: column; align-items: stretch; margin-top: 24px; }
   .cv-button { justify-content: center; }
   .perso { grid-template-columns: 1fr; gap: 24px; }
+  .perso-text, .perso-big { grid-column: 1 / -1; }
 }
 
 /* Petits écrans : menu sur une seule ligne */
