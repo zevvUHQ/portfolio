@@ -271,3 +271,10 @@ img.thumb { display: block; padding: 0; background: #e4e0d6; }
   .cv-button { justify-content: center; }
   .perso { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* Petits écrans : menu sur une seule ligne */
+@media (max-width: 560px) {
+  .logo, .top nav a { white-space: nowrap; }
+  .top nav { gap: 14px; font-size: 13px; }
+  .top nav a[href="#apropos"], .top nav sup { display: none; }
+}
