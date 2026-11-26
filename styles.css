@@ -86,7 +86,14 @@ h1 em { color: var(--pop); letter-spacing: -.035em; }
 }
 .hero-main { align-self: center; }
 .hero h1 { font-size: clamp(56px, 10vw, 168px); line-height: .88; letter-spacing: -.06em; }
-.hero .lead { margin-top: 32px; font-size: clamp(18px, 1.6vw, 22px); max-width: 34ch; }
+.hero-intro { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 32px; }
+.hero .lead { font-size: clamp(18px, 1.6vw, 22px); max-width: 34ch; }
+.cv-button {
+  flex: none; display: inline-flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px;
+  background: var(--pop); color: var(--ink); font-size: 16px; font-weight: 600; transition: background .25s;
+}
+.cv-button:hover { background: var(--bg); }
+.hero .cv-button:focus-visible { outline-color: var(--bg); }
 .hero-meta {
   display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
   margin-top: 40px; padding-top: 18px; border-top: 1px solid rgba(246, 243, 243, .35);
@@ -102,9 +109,12 @@ h1 em { color: var(--pop); letter-spacing: -.035em; }
 
 /* ---------- Bandeau ---------- */
 .marquee { overflow: hidden; padding: 18px 0; background: var(--pop); color: var(--ink); }
-.marquee-track { display: flex; width: max-content; animation: slide 32s linear infinite; }
+.marquee-track { display: flex; width: max-content; animation: slide 64s linear infinite; }
 .marquee span { font-size: clamp(28px, 3.6vw, 52px); letter-spacing: -.04em; font-weight: 500; padding-right: 40px; white-space: nowrap; }
-.marquee span::after { content: "✳"; color: var(--accent); font-size: .6em; margin-left: 40px; vertical-align: middle; }
+.marquee span::after {
+  content: ""; display: inline-block; width: .42em; height: .42em; margin-left: 40px; vertical-align: middle; background: var(--accent);
+  clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%);
+}
 @keyframes slide { to { transform: translateX(-50%); } }
 
 /* ---------- Sections ---------- */
@@ -232,7 +242,6 @@ img.thumb { display: block; padding: 0; background: #e4e0d6; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
-  .marquee-track { animation: none; }
 }
 
 /* ---------- Responsive ---------- */
@@ -258,5 +267,7 @@ img.thumb { display: block; padding: 0; background: #e4e0d6; }
   .hero-photo { order: -1; }
   .hero-photo img { max-height: 70svh; aspect-ratio: 4 / 5; height: auto; }
   .hero-meta { grid-template-columns: 1fr; }
+  .hero-intro { flex-direction: column; align-items: stretch; margin-top: 24px; }
+  .cv-button { justify-content: center; }
   .perso { grid-template-columns: 1fr; gap: 24px; }
 }
