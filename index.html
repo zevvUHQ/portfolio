@@ -1,193 +1,215 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Evan Zivic - Portfolio</title>
-    <link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Evan Zivic · Portfolio — e-commerce, marketing digital, création</title>
+  <meta name="description" content="Portfolio d'Evan Zivic : e-commerce, marketing digital, design, vidéo et web. En recherche d'un CDI en Île-de-France.">
+  <meta property="og:title" content="Evan Zivic · Portfolio">
+  <meta property="og:description" content="E-commerce, marketing digital, design, vidéo et web. En recherche d'un CDI en Île-de-France.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://www.evanzivic.pro/">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="logo"><a href="index.html" class="lien-logo">Evan Zivic</a></div>
-        <nav class="hamburger-menu">
-            <button class="menu-btn" id="menu-toggle">
-                ☰
-            </button>
-            <ul id="menu" class="menu">
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="travaux.html">Mes Travaux</a></li>
-                <li><a href="contact.html">Contact</a></lia>
-                <li><a href="pdf/CV_Evan_Zivic.pdf" target="_blank">Mon CV</a></li>
-            </ul>
-        </nav>
-    </header>
+  <a class="skip" href="#main">Aller au contenu</a>
 
-    <main>
-        <section id="presentation" class="section">
-            <div class="presentation-content">
-                <div class="presentation-text">
-                    <h1>Bienvenue dans mon <br><span class="animated-word">PORTFOLIO</span></h1>
-                    <p>Je suis <strong>Evan Zivic</strong>, <strong>créateur audiovisuel</strong> passionné par la <strong>créativité numérique</strong> et l'exploration de nouveaux univers <strong>visuels</strong> et <strong>sonores</strong>. J’aime concevoir des projets qui allient <strong>esthétisme, narration et engagement</strong>, en utilisant divers médiums comme la <strong>vidéo, le graphisme et le montage sonore</strong>. Je travail actuellement à <strong>l'ASIMAT-ASSMAT</strong> en tant que <strong>Chargé de communication</strong></p>
-                </div>
-                <div class="presentation-buttons">
-                    <a href="travaux.html" class="btn">Mes Travaux</a>
-                    <a href="contact.html" class="btn">Contact</a>
-                    <a href="pdf/CV_Evan_Zivic.pdf" target="_blank" class="btn cv-btn">Mon CV</a>
-                </div>
-            </div>
-            <div class="presentation-img">
-                <img src="images/evan_zivic.jpg" alt="Evan Zivic">
-            </div>
-        </section>
+  <header class="top">
+    <a class="logo" href="#">Evan Zivic<span>®</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#competences">Compétences</a>
+      <a href="#realisations">Réalisations <sup>06</sup></a>
+      <a href="#apropos">À propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-        <section id="skills" class="section">
-            <div class="skills-wrapper">
-                <div class="skills-container">
-                    <div class="skill">
-                        <img src="images/photoshop-logo.png" alt="Photoshop">
-                        <p>Photoshop</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/illustrator-logo.png" alt="Illustrator">
-                        <p>Illustrator</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/premierepro-logo.png" alt="Premiere Pro">
-                        <p>Première Pro</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/canva-logo.png" alt="Canva">
-                        <p>Canva</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/davinci-logo.png" alt="DaVinci Resolve">
-                        <p>DaVinci Resolve</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/word-logo.png" alt="Word">
-                        <p>Word</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/excel-logo.png" alt="Excel">
-                        <p>Excel</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/audacity-logo.png" alt="Audacity">
-                        <p>Audacity</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/html-logo.png" alt="Html">
-                        <p>Html</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/css-logo.png" alt="Css">
-                        <p>Css</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/js-logo.png" alt="Js">
-                        <p>Js</p>
-                    </div>
-                    <div class="skill">
-                        <img src="images/php-logo.png" alt="Php">
-                        <p>Php</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="expertises" class="section">
-            <h2>Mes Expertises</h2>
-            <div class="expertises-grid">
-                <div class="expertise-item">
-                    <div class="icon">
-                        <img src="svg/icon1.svg" alt="Communauté">
-                    </div>
-                    <h3>Gestion de communauté</h3>
-                    <p>Je gère et anime des communautés en ligne, en créant des interactions engageantes et en cultivant des relations solides entre les membres.</p>
-                </div>
-                <div class="expertise-item">
-                    <div class="icon">
-                        <img src="svg/icon2.svg" alt="Makreting Digital">
-                    </div>
-                    <h3>Marketing digital</h3>
-                    <p>Je développe et mets en œuvre des stratégies de marketing en ligne pour promouvoir des produits ou services, en utilisant des outils comme les réseaux sociaux.</p>
-                </div>
-                <div class="expertise-item">
-                    <div class="icon">
-                        <img src="svg/icon3.svg" alt="Graphisme">
-                    </div>
-                    <h3>Graphisme</h3>
-                    <p>Je conçois des visuels attractifs et fonctionnels pour différents supports, en alliant créativité et esthétisme pour répondre aux besoins de communication.</p>
-                </div>
-            </div>
-        </section>
-        
-
-        <section class="travaux">
-            <div class="travaux-container">
-                <!-- Grille des travaux -->
-                <div class="travaux-grid">
-                    <a href="travaux/page1.html" class="work-item">
-                        <img src="images/1.png" alt="Projet 1">
-                        <h3>Projet 1</h3>
-                    </a>
-                    <a href="travaux/page2.html" class="work-item">
-                        <img src="images/2.png" alt="Projet 2">
-                        <h3>Projet 2</h3>
-                    </a>
-                    <a href="travaux/page3.html" class="work-item">
-                        <img src="images/3.png" alt="Projet 3">
-                        <h3>Projet 3</h3>
-                    </a>
-                    <a href="travaux/page4.html" class="work-item">
-                        <img src="images/4.png" alt="Projet 4">
-                        <h3>Projet 4</h3>
-                    </a>
-                </div>
-                <div class="travaux-texte">
-                    <h2>Mes Travaux</h2>
-                    <p>Découvrez mes projets, où je combine créativité et technique pour donner vie à des idées uniques. Mon travail reflète mon engagement envers l'innovation et l'esthétique.</p>
-                    <a href="travaux.html" class="voir-plus-btn">Découvrir plus</a>
-                </div>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <div class="top">
-          <div class="left">
-            <p>Vous pouvez me contacter ici par mail :</p>
-            <a href="mailto:evanzivic@gmail.com" class="contact-button">
-                <img src="svg/email.svg" alt="email" class="email-icon">Me contacter par email 
-            </a>
-            <div class="telephone">
-            <p>Et même ici par téléphone : </p>
-            <a href="tel:+33761094990" class="contact-button">
-                <img src="svg/telephone.svg" alt="email" class="email-icon">Me contacter par téléphone
-            </a>
-            </div>
-          </div>
-    
-      
-            <div class="back">
-              <h3>Retour en arrière</h3>
-              <ul>
-                <li><a href="#presentation" class="scroll-link">Présentation</a></li>
-                <li><a href="#expertises" class="scroll-link">Expertises</a></li>
-                <li><a href="#travaux" class="scroll-link">Travaux</a></li>
-              </ul>
-            </div>
-          </div>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <h1>
+        <span class="line">Je conçois, je filme,</span>
+        <span class="line">je code et je</span>
+        <span class="line"><em>communique</em>.</span>
+      </h1>
+      <div class="hero-grid">
+        <p class="hero-label">(Profil)</p>
+        <p class="lead">Je mets le design, la vidéo et le web au service de l'e-commerce et du marketing digital. Une seule personne pour créer, lancer et faire grandir une marque en ligne.</p>
+        <div class="hero-now">
+          <p class="hero-label">(Actuellement)</p>
+          <p>Chargé de communication<br>ASIMAT-ASSMAT</p>
+          <p class="hero-label hero-gap">(Recherche)</p>
+          <p>CDI en marketing digital<br>&amp; e-commerce · Île-de-France</p>
         </div>
-      
-        <div class="bottom">
-          <p class="copyright">© 2025 Evan Zivic. Tous droits réservés.</p>
-          <div class="social-icons">
-            <a href="https://linkedin.com/in/evan-zivic" target="_blank" class="social-link">
-              <img src="svg/linkedin.svg" alt="LinkedIn">
-            </a>
-          </div>
+        <a class="scroll-cue" href="#competences" aria-label="Voir la suite">↓</a>
+      </div>
+    </section>
+
+    <!-- BANDEAU -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>E-commerce</span><span>Marketing digital</span><span>Stratégie de communication</span><span>Design</span><span>Vidéo</span><span>Web</span>
+        <span>E-commerce</span><span>Marketing digital</span><span>Stratégie de communication</span><span>Design</span><span>Vidéo</span><span>Web</span>
+      </div>
+    </div>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="section">
+      <div class="section-head">
+        <h2>Compétences</h2>
+        <p class="head-note">Tout ce qu'il faut pour lancer, faire connaître et faire vivre une marque en ligne.</p>
+      </div>
+      <ol class="skills">
+        <li>
+          <span class="skill-n">01</span>
+          <h3>E-commerce &amp; web</h3>
+          <p>Création et gestion de boutiques en ligne, sites vitrines, intégration.</p>
+          <span class="skill-tools">Shopify · WordPress · HTML · CSS · JavaScript</span>
+        </li>
+        <li>
+          <span class="skill-n">02</span>
+          <h3>Marketing digital &amp; communication</h3>
+          <p>Stratégie de communication, réseaux sociaux, gestion de créateurs de contenu.</p>
+          <span class="skill-tools">YouTube · TikTok · Twitch · Discord · Suite Microsoft</span>
+        </li>
+        <li>
+          <span class="skill-n">03</span>
+          <h3>Design &amp; photo</h3>
+          <p>Identités visuelles, maquettes, visuels produits et réseaux sociaux, photographie.</p>
+          <span class="skill-tools">Figma · Photoshop · Illustrator · Lightroom · Canva</span>
+        </li>
+        <li>
+          <span class="skill-n">04</span>
+          <h3>Vidéo, motion &amp; 3D</h3>
+          <p>Tournage, montage, étalonnage, animation et modélisation 3D.</p>
+          <span class="skill-tools">Premiere Pro · After Effects · DaVinci Resolve · Blender</span>
+        </li>
+      </ol>
+    </section>
+
+    <!-- RÉALISATIONS
+         TODO : projets d'exemple, à remplacer par les vrais.
+         Pour mettre une vraie image : remplacer le <div class="thumb ..."> par
+         <img class="thumb" src="images/nom.jpg" alt="Description courte" loading="lazy"> -->
+    <section id="realisations" class="section">
+      <div class="section-head">
+        <h2>Réalisations</h2>
+        <div class="filters" role="group" aria-label="Filtrer les réalisations">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Tout</button>
+          <button type="button" class="filter" data-filter="web" aria-pressed="false">E-commerce &amp; web</button>
+          <button type="button" class="filter" data-filter="com" aria-pressed="false">Communication</button>
+          <button type="button" class="filter" data-filter="design" aria-pressed="false">Design</button>
+          <button type="button" class="filter" data-filter="video" aria-pressed="false">Vidéo</button>
         </div>
-      </footer>
-    <script src="data/script.js"></script>
+      </div>
+
+      <div class="works">
+        <article class="work" data-cat="web">
+          <div class="thumb c-ink"><span class="cover-title">Boutique Shopify</span></div>
+          <div class="work-info">
+            <span class="work-n">01</span>
+            <h3>Boutique Shopify</h3>
+            <span class="work-cat">E-commerce — 20XX</span>
+          </div>
+          <p class="work-desc">Projet à venir.</p>
+        </article>
+
+        <article class="work" data-cat="com">
+          <div class="thumb c-accent"><span class="cover-title">ASIMAT-ASSMAT</span></div>
+          <div class="work-info">
+            <span class="work-n">02</span>
+            <h3>ASIMAT-ASSMAT</h3>
+            <span class="work-cat">Communication — 2025</span>
+          </div>
+          <p class="work-desc">Projet à venir.</p>
+        </article>
+
+        <article class="work" data-cat="design">
+          <div class="thumb c-sand"><span class="cover-title">Identité visuelle</span></div>
+          <div class="work-info">
+            <span class="work-n">03</span>
+            <h3>Identité visuelle</h3>
+            <span class="work-cat">Design — 20XX</span>
+          </div>
+          <p class="work-desc">Projet à venir.</p>
+        </article>
+
+        <article class="work" data-cat="com">
+          <div class="thumb c-forest"><span class="cover-title">Créateurs de contenu</span></div>
+          <div class="work-info">
+            <span class="work-n">04</span>
+            <h3>Management de créateurs</h3>
+            <span class="work-cat">Communication — 20XX</span>
+          </div>
+          <p class="work-desc">Projet à venir.</p>
+        </article>
+
+        <article class="work" data-cat="video">
+          <div class="thumb c-stone"><span class="cover-title">Vidéo &amp; motion</span></div>
+          <div class="work-info">
+            <span class="work-n">05</span>
+            <h3>Vidéo &amp; motion</h3>
+            <span class="work-cat">Vidéo — 20XX</span>
+          </div>
+          <p class="work-desc">Projet à venir.</p>
+        </article>
+
+        <article class="work" data-cat="web">
+          <div class="thumb c-ink2"><span class="cover-title">Site WordPress</span></div>
+          <div class="work-info">
+            <span class="work-n">06</span>
+            <h3>Site WordPress</h3>
+            <span class="work-cat">Web — 20XX</span>
+          </div>
+          <p class="work-desc">Projet à venir.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos" class="section about">
+      <p class="hero-label">(À propos)</p>
+      <p class="about-text">Je suis <em>polyvalent</em>&nbsp;: je peux porter un projet seul, du visuel à la boutique, de la vidéo à sa diffusion.</p>
+      <div class="about-cols">
+        <div>
+          <h3 class="col-title">Parcours</h3>
+          <ul class="timeline">
+            <li><span>Chargé de communication<br><small>ASIMAT-ASSMAT</small></span><span class="when">août 2025 — août 2027</span></li>
+            <li><span>Management de créateurs de contenu<br><small>YouTube, TikTok, Twitch, Discord</small></span><span class="when"></span></li>
+            <li><span>Diplôme : BUT MMI, Stratégie de communication<br><small>Métiers du Multimédia et de l'Internet</small></span><span class="when">2027</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="col-title">Outils</h3>
+          <ul class="tools">
+            <li>Shopify</li><li>WordPress</li><li>Figma</li><li>Photoshop</li><li>Illustrator</li><li>Lightroom</li>
+            <li>Premiere Pro</li><li>After Effects</li><li>DaVinci Resolve</li><li>Blender</li><li>Canva</li>
+            <li>Suite Microsoft</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <p class="hero-label">(Contact)</p>
+      <h2>Un projet&nbsp;?<br><em>On en parle.</em></h2>
+      <a class="mail" href="mailto:evanzivic.pro@gmail.com">evanzivic.pro@gmail.com <span aria-hidden="true">↗</span></a>
+      <ul class="socials">
+        <li><a href="https://www.linkedin.com/in/evan-zivic/" rel="noopener noreferrer" target="_blank">LinkedIn</a></li>
+        <!-- TODO plus tard : Behance / YouTube / GitHub, et CV :
+        <li><a href="CV-Evan-Zivic.pdf">CV (PDF)</a></li> -->
+        <li><span>Recherche un CDI en Île-de-France</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© <span id="year">2026</span> Evan Zivic</span>
+    <a href="#">Haut de page ↑</a>
+  </footer>
 </body>
 </html>
